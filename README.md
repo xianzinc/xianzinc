@@ -1,8 +1,12 @@
 # 😃 嗨，很高兴认识你
 
 初めまして。私は Hanif(ハニフ) です。Bandung/Indonesia から来ました。どうぞよろしくo願いします
-
 <br/>
+
+<p align="center">
+  <img src="giphy.gif" alt="Hari yang Melelahkan">
+</p>
+
 
 ## 🛠️ 我是大師
 
